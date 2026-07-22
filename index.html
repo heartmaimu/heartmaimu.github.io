@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ページタイトル</title>
+
+  <meta name="description" content="ページの説明（検索結果に表示されることがあります）" />
+
+  <!-- CSS（必要なら外部ファイルに変更） -->
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", "Hiragino Sans", sans-serif; }
+    header, main, footer { max-width: 960px; margin: 0 auto; padding: 16px; }
+    header { border-bottom: 1px solid #e5e5e5; }
+    nav a { margin-right: 12px; text-decoration: none; color: #0b57d0; }
+    .card { border: 1px solid #e5e5e5; border-radius: 12px; padding: 16px; margin-top: 16px; }
+    footer { border-top: 1px solid #e5e5e5; color: #666; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div>
+      <h1 style="margin:0;">サイト名</h1>
+      <nav aria-label="グローバルナビゲーション">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ヒーロー -->
+    <section aria-labelledby="hero-title">
+      <h2 id="hero-title">見出し（キャッチコピー）</h2>
+      <p>ここに短い説明文を書きます。</p>
+      <p>
+        <a href="#contact">お問い合わせへ</a>
+      </p>
+    </section>
+
+    <!-- 本文セクション -->
+    <section id="about" aria-labelledby="about-title">
+      <h3 id="about-title">About</h3>
+      <div class="card">
+        <h4>サブ見出し</h4>
+        <p>本文テキストをここに書きます。</p>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h3 id="services-title">Services</h3>
+      <ul>
+        <li>サービス1</li>
+        <li>サービス2</li>
+        <li>サービス3</li>
+      </ul>
+    </section>
+
+    <!-- フォーム例 -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h3 id="contact-title">Contact</h3>
+      <form action="#" method="post">
+        <div>
+          <label for="name">お名前</label><br />
+          <input id="name" name="name" type="text" autocomplete="name" required />
+        </div>
+
+        <div style="margin-top:12px;">
+          <label for="email">メールアドレス</label><br />
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+
+        <div style="margin-top:12px;">
+          <label for="message">お問い合わせ内容</label><br />
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div style="margin-top:12px;">
+          <button type="submit">送信</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 サイト名. All rights reserved.</p>
+  </footer>
+
+  <!-- JS（必要なら） -->
+  <script>
+    // ここに必要なJSを書きます
+    // 例：送信前バリデーションなど
+  </script>
+</body>
+</html>
